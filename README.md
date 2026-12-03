@@ -16,6 +16,10 @@ The system reads orientation data (pitch angle) from an IMU sensor, filters
 the noise using a **Kalman Filter**, and computes the necessary motor
 adjustments using a **PID (Proportional-Integral-Derivative)** controller.
 
+<p align="center">
+  <img src="assets/control-loop.svg" alt="Control loop: MPU6050, complementary filter, PID, L298N motors, with Bluetooth tuning" width="860" />
+</p>
+
 <!--
   TODO: Add a photo or short GIF of the robot balancing here, e.g.:
   ![Robot balancing demo](assets/balance-demo.gif)
