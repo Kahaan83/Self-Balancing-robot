@@ -43,8 +43,8 @@ void setup() {
   long sum = 0;
   const int samples = 200;
   for (int i = 0; i < samples; i++) {
-    int16_t gx = mpu.getRotationX();
-    sum += gx;
+    int16_t gy = mpu.getRotationY();  // same axis as the pitch rate used in loop()
+    sum += gy;
     delay(5);
   }
   gyroBias = sum / float(samples);
